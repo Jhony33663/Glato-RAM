@@ -1,0 +1,9 @@
+_db/
+_php.ini
+_wp_tmp/
+_wp_latest.zip
+_local_pkg/
+_p1_data.json
+_p2_data.json
+wordpress.zip
+*.log

@@ -1,0 +1,436 @@
+{
+  "version": "0.4",
+  "title": "Gelato - Efecto Dia a Noche + Luces + Zoom (Elementor Pro)",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "hero001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "vh",
+          "size": 100
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_position": "center center",
+        "background_size": "cover",
+        "_title": "1. HERO (100vh - Foto de Dia)"
+      },
+      "elements": [
+        {
+          "id": "hero_heading01",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "GELATO ARTESANAL",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 64
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "daynight_parent01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "vh",
+          "size": 250
+        },
+        "min_height_mobile": {
+          "unit": "vh",
+          "size": 100
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "_title": "2. CONTENEDOR PADRE SCROLL (250vh)"
+      },
+      "elements": [
+        {
+          "id": "daynight_sticky01",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "min_height": {
+              "unit": "vh",
+              "size": 100
+            },
+            "overflow": "hidden",
+            "sticky": "top",
+            "sticky_on": [
+              "desktop",
+              "tablet"
+            ],
+            "sticky_offset": 0,
+            "sticky_parent": "yes",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_title": "Sticky Viewport (100vh)"
+          },
+          "elements": [
+            {
+              "id": "img_day01",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "_position": "absolute",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_z_index": 1,
+                "_title": "Capa 1 - Foto Dia"
+              }
+            },
+            {
+              "id": "img_night01",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "_position": "absolute",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_z_index": 2,
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_opacity_fx": "yes",
+                "motion_fx_opacity_direction": "out-in",
+                "motion_fx_opacity_level": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "motion_fx_opacity_range": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 20,
+                    "end": 50
+                  }
+                },
+                "custom_css": "selector img { will-change: opacity; }",
+                "_title": "Capa 2 - Foto Noche (Fade 20%-50%)"
+              }
+            },
+            {
+              "id": "img_glow01",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "_position": "absolute",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_z_index": 3,
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_opacity_fx": "yes",
+                "motion_fx_opacity_direction": "out-in",
+                "motion_fx_opacity_level": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "motion_fx_opacity_range": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 40,
+                    "end": 60
+                  }
+                },
+                "custom_css": "selector img { mix-blend-mode: screen; will-change: opacity; }",
+                "_title": "Capa 3 - Mascara Luz 1 (40%-60%)"
+              }
+            },
+            {
+              "id": "img_glow02",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "_position": "absolute",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_z_index": 4,
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_opacity_fx": "yes",
+                "motion_fx_opacity_direction": "out-in",
+                "motion_fx_opacity_level": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "motion_fx_opacity_range": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 55,
+                    "end": 75
+                  }
+                },
+                "custom_css": "selector img { mix-blend-mode: screen; will-change: opacity; }",
+                "_title": "Capa 4 - Mascara Luz 2 (55%-75%)"
+              }
+            },
+            {
+              "id": "img_glow03",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "_position": "absolute",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 0
+                },
+                "_z_index": 5,
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_opacity_fx": "yes",
+                "motion_fx_opacity_direction": "out-in",
+                "motion_fx_opacity_level": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "motion_fx_opacity_range": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 70,
+                    "end": 90
+                  }
+                },
+                "custom_css": "selector img { mix-blend-mode: screen; will-change: opacity; }",
+                "_title": "Capa 5 - Mascara Luz 3 (70%-90%)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoom_parent01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "vh",
+          "size": 200
+        },
+        "min_height_mobile": {
+          "unit": "vh",
+          "size": 100
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "_title": "3. CONTENEDOR ZOOM INFINITO (200vh)"
+      },
+      "elements": [
+        {
+          "id": "zoom_sticky01",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "min_height": {
+              "unit": "vh",
+              "size": 100
+            },
+            "overflow": "hidden",
+            "sticky": "top",
+            "sticky_on": [
+              "desktop",
+              "tablet"
+            ],
+            "sticky_offset": 0,
+            "sticky_parent": "yes",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_title": "Sticky Zoom Viewport (100vh)"
+          },
+          "elements": [
+            {
+              "id": "img_zoom01",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "object-fit": "cover",
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_scale_fx": "yes",
+                "motion_fx_scale_direction": "in",
+                "motion_fx_scale_speed": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "motion_fx_scale_range": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 10,
+                    "end": 90
+                  }
+                },
+                "_title": "Imagen Zoom Infinito"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

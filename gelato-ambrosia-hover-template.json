@@ -1,0 +1,43 @@
+{
+  "version": "0.4",
+  "title": "Ambrosia Gelato - Efecto Hover Exacto (@capazeroo) - Elementor Pro",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "ambrosia_hero01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "vh",
+          "size": 100
+        },
+        "overflow": "hidden",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "_title": "Ambrosia - Escena Interactiva Dia/Noche + Luces"
+      },
+      "elements": [
+        {
+          "id": "ambrosia_html01",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<style>\n#ambrosia-stage {\n  position: relative;\n  width: 100%;\n  height: 100vh;\n  overflow: hidden;\n  background: #0b0e14;\n  font-family: Georgia, 'Times New Roman', serif;\n}\n#ambrosia-stage .layer {\n  position: absolute;\n  inset: 0;\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  pointer-events: none;\n}\n#ambrosia-stage .night,\n#ambrosia-stage .lt {\n  opacity: 0;\n  transition: opacity 1.1s cubic-bezier(.22, .61, .36, 1);\n  will-change: opacity;\n}\n#ambrosia-stage .lt {\n  mix-blend-mode: screen;\n}\n#ambrosia-stage.is-night .night {\n  opacity: 1;\n}\n#ambrosia-stage[data-active='1'] .lt-1,\n#ambrosia-stage[data-active='2'] .lt-2,\n#ambrosia-stage[data-active='3'] .lt-3,\n#ambrosia-stage[data-active='4'] .lt-4 {\n  opacity: 1;\n}\n.amb-nav {\n  position: absolute;\n  top: 0;\n  left: 0;\n  right: 0;\n  z-index: 20;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 22px 40px;\n  color: #fff;\n  font-family: system-ui, -apple-system, sans-serif;\n  font-size: 13px;\n}\n.amb-logo {\n  font-family: Georgia, serif;\n  font-size: 20px;\n  letter-spacing: 0.04em;\n}\n.amb-links {\n  display: flex;\n  align-items: center;\n  gap: 20px;\n}\n.amb-pill {\n  background: #fff;\n  color: #111;\n  padding: 9px 18px;\n  border-radius: 999px;\n  text-decoration: none;\n  font-weight: 600;\n  font-size: 12px;\n}\n.amb-hotspots {\n  position: absolute;\n  inset: 0;\n  z-index: 15;\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}\n.amb-spot {\n  position: relative;\n  cursor: pointer;\n}\n.amb-card {\n  position: absolute;\n  bottom: 24%;\n  left: 50%;\n  transform: translateX(-50%) translateY(10px);\n  width: 270px;\n  padding: 18px;\n  border-radius: 16px;\n  background: rgba(14, 17, 24, 0.72);\n  backdrop-filter: blur(14px);\n  -webkit-backdrop-filter: blur(14px);\n  border: 1px solid rgba(255, 255, 255, 0.14);\n  color: #fff;\n  opacity: 0;\n  pointer-events: none;\n  transition: opacity 0.45s ease, transform 0.45s ease;\n  font-family: system-ui, -apple-system, sans-serif;\n}\n.amb-spot:hover .amb-card {\n  opacity: 1;\n  transform: translateX(-50%) translateY(0);\n  pointer-events: auto;\n}\n.amb-card h3 {\n  margin: 0 0 6px;\n  font-family: Georgia, serif;\n  font-size: 20px;\n  font-weight: 500;\n}\n.amb-card p {\n  margin: 0 0 12px;\n  font-size: 12px;\n  line-height: 1.45;\n  color: rgba(255, 255, 255, 0.78);\n}\n.amb-card-foot {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.amb-price {\n  font-weight: 600;\n  font-size: 15px;\n}\n</style>\n\n<div id=\"ambrosia-stage\">\n  <!-- REEMPLAZA LAS URLs CON TUS IMAGENES WEBP ALINEADAS AL PIXEL -->\n  <img class=\"layer day\" src=\"URL_FOTO_DIA.webp\" alt=\"Ambrosia Dia\" />\n  <img class=\"layer night\" src=\"URL_FOTO_NOCHE.webp\" alt=\"Ambrosia Noche\" />\n  <img class=\"layer lt lt-1\" src=\"URL_MASCARA_LUZ_1.png\" alt=\"Luz 1\" />\n  <img class=\"layer lt lt-2\" src=\"URL_MASCARA_LUZ_2.png\" alt=\"Luz 2\" />\n  <img class=\"layer lt lt-3\" src=\"URL_MASCARA_LUZ_3.png\" alt=\"Luz 3\" />\n  <img class=\"layer lt lt-4\" src=\"URL_MASCARA_LUZ_4.png\" alt=\"Luz 4\" />\n\n  <header class=\"amb-nav\">\n    <div>Mykonos · Temporada 2026</div>\n    <div class=\"amb-logo\">✦ Ambrosia</div>\n    <div class=\"amb-links\">\n      <span>Sabores</span>\n      <span>Reservar mesa</span>\n      <a href=\"#\" class=\"amb-pill\">Pedir para llevar</a>\n    </div>\n  </header>\n\n  <div class=\"amb-hotspots\">\n    <div class=\"amb-spot\" data-spot=\"1\">\n      <div class=\"amb-card\">\n        <h3>Pistacho de Egina</h3>\n        <p>Tostado lento a la piedra con sal marina del Egeo.</p>\n        <div class=\"amb-card-foot\">\n          <span class=\"amb-price\">€4,50</span>\n          <a href=\"#\" class=\"amb-pill\">Pedir para llevar</a>\n        </div>\n      </div>\n    </div>\n    <div class=\"amb-spot\" data-spot=\"2\">\n      <div class=\"amb-card\">\n        <h3>Higo y Vinsanto</h3>\n        <p>Higos maduros macerados en vino dulce de Santorini.</p>\n        <div class=\"amb-card-foot\">\n          <span class=\"amb-price\">€5,00</span>\n          <a href=\"#\" class=\"amb-pill\">Pedir para llevar</a>\n        </div>\n      </div>\n    </div>\n    <div class=\"amb-spot\" data-spot=\"3\">\n      <div class=\"amb-card\">\n        <h3>Miel de Tomillo</h3>\n        <p>Yogur griego colado y miel silvestre de las Cícladas.</p>\n        <div class=\"amb-card-foot\">\n          <span class=\"amb-price\">€4,50</span>\n          <a href=\"#\" class=\"amb-pill\">Pedir para llevar</a>\n        </div>\n      </div>\n    </div>\n    <div class=\"amb-spot\" data-spot=\"4\">\n      <div class=\"amb-card\">\n        <h3>Vainilla Bourbon</h3>\n        <p>Vaina entera infusionada en crema fresca artesanal.</p>\n        <div class=\"amb-card-foot\">\n          <span class=\"amb-price\">€4,50</span>\n          <a href=\"#\" class=\"amb-pill\">Pedir para llevar</a>\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n\n<script>\n(function() {\n  const stage = document.getElementById('ambrosia-stage');\n  if (!stage) return;\n  stage.querySelectorAll('.amb-spot').forEach(spot => {\n    spot.addEventListener('mouseenter', () => {\n      stage.classList.add('is-night');\n      stage.setAttribute('data-active', spot.dataset.spot);\n    });\n    spot.addEventListener('mouseleave', () => {\n      stage.classList.remove('is-night');\n      stage.removeAttribute('data-active');\n    });\n  });\n})();\n</script>",
+            "_title": "HTML - Escena Ambrosia Hover + Tarjetas"
+          }
+        }
+      ]
+    }
+  ]
+}
